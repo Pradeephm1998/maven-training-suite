@@ -1,4 +1,6 @@
-  for the  test  Maven Training Suite (Two Modules)
+this is  from the  stg 
+
+for the  test  Maven Training Suite (Two Modules)
 ================================
 
 This zip is a training project to demo:

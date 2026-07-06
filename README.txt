@@ -1,5 +1,4 @@
-  for the  test  Maven Training Suite (Two Modules)
-================================
+this is the  devops  class================================
 
 This zip is a training project to demo:
 - mvn -v, validate, compile, test, package, install

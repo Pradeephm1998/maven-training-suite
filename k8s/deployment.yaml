@@ -17,7 +17,8 @@ spec:
         - name: ecr-secret
       containers:
         - name: maven-demo-app
-          image: IMAGE_PLACEHOLDER
+          # image: IMAGE_PLACEHOLDER
+          image: 044272078796.dkr.ecr.ap-southeast-1.amazonaws.com/maven-demo-app:1
           imagePullPolicy: Always
           ports:
             - containerPort: 8080

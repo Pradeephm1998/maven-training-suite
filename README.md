@@ -1,3 +1,3 @@
-# maven-training-suite
+# maven
 
 #  this is for  testing the  pipeline  

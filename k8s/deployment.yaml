@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: maven-demo-app
+  namespace: maven-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: maven-demo-app
+  template:
+    metadata:
+      labels:
+        app: maven-demo-app
+    spec:
+      imagePullSecrets:
+        - name: ecr-secret
+      containers:
+        - name: maven-demo-app
+          image: IMAGE_PLACEHOLDER
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
